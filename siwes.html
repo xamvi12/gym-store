@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="siwes.css">
+    <title>Viv's Gear</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">VIV's GEAR</div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Home</a></li>
+                <li class="nav-item">
+                    <a href="shop.html" class="nav-link">Shop Here</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <button id="loginbtn" class="nav-link" onclick="document.getElementById('openlogin').style.display='block'">Login</button>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><img src="images/shopping-cart.png" style="max-width: 40px;" title="your cart"></a>
+                </li>
+            </ul>
+            <!--for the login form-->
+             <div class="modal" id="openlogin">
+                        <div class="modal-content">
+                            <span class="close" onclick="document.getElementById('openlogin').style.display='none'" title="close">&times;</span>
+                            <form class="modal-layout animate" action="get" method="post">
+                                <div class="imgcontainer">
+                                    <img src="images/[CITYPNG.COM]White User Member Guest Icon PNG Image - 4000x4000.png" alt="avatar" class="avatar">
+                                </div>
+                                <div class="form-container">
+                                    <label for="Username"><b>Username</b>
+                                        <input type="text" placeholder="Username" required>
+                                    </label><br><br>
+                                    <label for="password"><b>Password</b>
+                                        <input type="password" placeholder="enter password" required>
+                                    </label><br><br>
+                                    <button class="submit">Login</button><br><br>
+                                    <label>
+                                        <input type="checkbox" checked="checked"> Remember me
+                                    </label><br><br>
+                                    <div class="container" >
+                                        <div>Don't have an account? <a href="#">Sign up</a></div><br>
+                                        <div><a href="#">Forgot password</a></div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <section>
+        <div class="section-head">
+            <h1>
+                <span>We Provide Essentials</span><br>
+                <span>for a perfect</span><br>
+                <span>Workout Session</span>
+            </h1>
+            <button class="section-headbtn">Shop Now!</button>
+        </div>
+        <div class="section-head2">
+            <div>
+                <h2>Check out our Collections</h2>
+            </div>
+            <div class="imgdiv">
+                <div class="imgd animate ani" style="background-image: url(images/frau-die-yoga-auf-matte-zu-hause-ausubt.jpg);"><h3>Yoga & Pilates</h3></div>
+                <div class="imgd animate" style="background-image: url(images/sportliche-frau-im-freien-trainieren.jpg);"><h3>Fitness Accessories</h3></div>
+                <div class="imgd animate" style="background-image: url(images/fitnesstraining-fur-frauen-innenraumen.jpg);"><h3>Weight Training</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer">
+            <div style="font-size: 1rem;"><b>Viv's Gear</b></div>
+            <div><b>Store</b><br>
+                <span> Shop</span><br>
+                <span>Store policy</span><br>
+                <span>FAQ</span><br>
+            </div>
+            <div><b>Contact us:</b><br>
+                <span>500 somewhere Sanfransico</span><br>
+                <span>zaraagwaraonye13@gmail.com</span><br>
+                <span>Tel: 123-456-789</span><br>
+            </div>
+        </div>
+    </footer>
+    <script src="siwes.js"></script>
+</body>
+</html>

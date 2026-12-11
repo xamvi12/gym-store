@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="siwes.css">
+    <title>Viv's Gear</title>
+</head>
+<body class="showCart">
+    <header>
+        <nav class="navbar">
+            <div class="logo">VIV's GEAR</div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="siwes.html" class="nav-link">Home</a></li>
+                <li class="nav-item">
+                    <a href="shop.html" class="nav-link">Shop Here</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <button id="loginbtn" class="nav-link" onclick="document.getElementById('openlogin').style.display='block'">Login</button>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><img src="images/shopping-cart.png" style="max-width: 40px;" title="your cart" class="cartIcon"></a>
+                </li>
+            </ul>
+            <!--for the login form-->
+             <div class="modal" id="openlogin">
+                        <div class="modal-content">
+                            <span class="close" onclick="document.getElementById('openlogin').style.display='none'" title="close">&times;</span>
+                            <form class="modal-layout animate" action="get" method="post">
+                                <div class="imgcontainer">
+                                    <img src="images/[CITYPNG.COM]White User Member Guest Icon PNG Image - 4000x4000.png" alt="avatar" class="avatar">
+                                </div>
+                                <div class="form-container">
+                                    <label for="Username"><b>Username</b>
+                                        <input type="text" placeholder="Username" required>
+                                    </label><br><br>
+                                    <label for="password"><b>Password</b>
+                                        <input type="password" placeholder="enter password" required>
+                                    </label><br><br>
+                                    <button class="submit">Login</button><br><br>
+                                    <label>
+                                        <input type="checkbox" checked="checked"> Remember me
+                                    </label><br><br>
+                                    <div class="container" >
+                                        <div>Don't have an account? <a href="#">Sign up</a></div><br>
+                                        <div><a href="#">Forgot password</a></div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="products" id="products">
+
+        <h2> All available products </h2>
+
+       <div class="product-container">
+         <div class="itemsdiv">
+             <div class="item">
+                <img src="images/still-life-yoga-equipment.jpg" alt="image">
+            </div>
+             <div class="content">
+                <h3> Yoga Mat</h3>
+                <div class="price">$12.00</div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+  
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/desktop-3363418_1280.jpg" alt="image">
+             </div>
+             <div class="content">
+                <h3> Kettle Bell</h3>
+                <div class="price">$16.00 </div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/physiotherapy-595529_1280.jpg" alt="image">
+             </div>
+             <div class="content">
+                <h3> Dumbells </h3>
+                <div class="price">$20.00 </div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/full-shot-woman-training-home.jpg" alt="image">
+             </div> 
+             <div class="content">
+                <h3>Stretch bands</h3>
+                <div class="price">$12.00 </div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/playground-902225_1920.jpg" alt="image">
+             </div>
+             <div class="content">
+                <h3>Pull-up bands</h3>
+                <div class="price">$12.00</div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/yoga-940359_1920.jpg" alt="image">
+             </div>
+             <div class="content">
+                <h3>Rubber yoga mat</h3>
+                <div class="price">$18.00</div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/boxing-415394_1920.jpg" alt="image">
+             </div>
+             <div class="content">
+                <h3>Boxing gloves</h3>
+                <div class="price">$10.00</div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/ropes-115131_1920.jpg" alt="image">
+             </div>
+             <div class="content">
+                <h3>Jump rope</h3>
+                <div class="price">$12.00  </div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/still-life-foam-roller.jpg" alt="img">
+             </div>
+             <div class="content">
+                <h3> Foam roller</h3>
+                <div class="price">$20.00 </div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/studio-electronic-device-modern-listen.jpg" alt="image">
+             </div>
+             <div class="content">
+                <h3>Headphones</h3>
+                <div class="price">$14.00 </div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/exercise-weights-iron-dumbbell-with-extra-plates.jpg" alt="image">
+             </div>
+             <div class="content">
+                <h3> Barbells</h3>
+                <div class="price">$25.00 </div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+
+        <div class="itemsdiv">
+             <div class="item">
+                <img src="images/yoga-pilates-equipment.jpg" alt="image">
+             </div>
+             <div class="content">
+                <h3> Excercise balls</h3>
+                <div class="price">$15.00  </div>
+                <button class="cartbtn"><p>Add to cart</p></button>
+             </div>
+        </div>
+       </div>
+    </section>
+
+    <!--Cart tab-->
+    <div class="cartTab">
+        <h1>Shopping Cart</h1>
+        <div class="ListCart">
+            <div class="CartItem">
+                <div class="cartimage">
+                    <img src="images/still-life-yoga-equipment.jpg" alt="">
+                </div>
+                <div class="name">Yoga Mat</div>
+                <div class="total price">$12.00</div>
+                <div class="quantity">
+                    <span class="minus"><</span>
+                    <span>1</span>
+                    <span class="add">></span>
+                </div>
+            </div>    
+        </div>
+        <div class="btns">
+            <button class="exit">Close</button>
+            <button class="checkout">Checkout</button>
+        </div>
+    </div>
+
+     <footer>
+        <div class="footer">
+            <div><b style="font-size: 2rem;">Viv's Gear</b></div>
+            <div ><b style="font-size: 2rem;" >Store</b><br>
+                <span> Shop</span><br>
+                <span>Store policy</span><br>
+                <span>FAQ</span><br>
+            </div>
+            <div><b style="font-size: 2rem;">Contact us:</b><br>
+                <span>500 somewhere Sanfransico</span><br>
+                <span>zaraagwaraonye13@gmail.com</span><br>
+                <span>Tel: 123-456-789</span><br>
+            </div>
+        </div>
+    </footer>
+    <script src="siwes.js"></script>
+</body>
+</html>
